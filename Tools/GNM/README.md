@@ -23,7 +23,7 @@ GNM for Maya brings Google's head model GNM (Generative aNthropometric Model, Ap
 
 ### Install
 
-1. Download `GNM-v1.0.0.zip` from the [release](../../releases/tag/GNM-v1.0.0) and unzip it.
+1. Download `GNM-v1.0.0.zip` from the [release](../../../../releases/tag/GNM-v1.0.0) and unzip it.
 2. Copy the `scripts` and `prefs` folders of `maya\2027` into your own `Documents\maya\2027`. Say yes if Windows
    asks to merge the folders.
 3. Open Maya and drag `install_GNM.mel` into the viewport. The GNM button appears on the **dt48plus** shelf.
@@ -61,7 +61,7 @@ GNM for Maya amène dans Maya, sous forme de rig, GNM, le modèle de tête gén�
 
 ### Installation
 
-1. Télécharge `GNM-v1.0.0.zip` depuis la [release](../../releases/tag/GNM-v1.0.0) et dézippe-le.
+1. Télécharge `GNM-v1.0.0.zip` depuis la [release](../../../../releases/tag/GNM-v1.0.0) et dézippe-le.
 2. Copie les dossiers `scripts` et `prefs` de `maya\2027` dans ton `Documents\maya\2027`. Réponds oui si Windows
    propose de fusionner les dossiers.
 3. Ouvre Maya et glisse `install_GNM.mel` dans le viewport. Le bouton GNM apparaît sur le shelf **dt48plus**.

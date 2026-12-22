@@ -21,7 +21,7 @@ Ladavac.
 
 ### Install
 
-1. Download `ColorMarker-v4.0.0.zip` from the [release](../../releases/tag/ColorMarker-v4.0.0) and unzip it.
+1. Download `ColorMarker-v4.0.0.zip` from the [release](../../../../releases/tag/ColorMarker-v4.0.0) and unzip it.
 2. Copy the `scripts` and `prefs` folders of `maya\2027` into your own `Documents\maya\2027`. Say yes if Windows
    asks to merge the folders.
 3. Open Maya and drag `install_ColorMarker.mel` into the viewport. The ColorMarker button appears on the
@@ -58,7 +58,7 @@ Klaudio Ladavac.
 
 ### Installation
 
-1. Télécharge `ColorMarker-v4.0.0.zip` depuis la [release](../../releases/tag/ColorMarker-v4.0.0) et dézippe-le.
+1. Télécharge `ColorMarker-v4.0.0.zip` depuis la [release](../../../../releases/tag/ColorMarker-v4.0.0) et dézippe-le.
 2. Copie les dossiers `scripts` et `prefs` de `maya\2027` dans ton `Documents\maya\2027`. Réponds oui si Windows
    propose de fusionner les dossiers.
 3. Ouvre Maya et glisse `install_ColorMarker.mel` dans le viewport. Le bouton ColorMarker apparaît sur le shelf
