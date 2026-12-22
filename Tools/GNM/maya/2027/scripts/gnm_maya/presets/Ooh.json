@@ -1,0 +1,13 @@
+{
+ "board": {
+  "C_jaw.ty": -0.35,
+  "L_mouth_funnelSuckD.ty": 0.7,
+  "L_mouth_funnelSuckU.ty": 0.7,
+  "L_mouth_pucker.ty": 0.3,
+  "R_mouth_funnelSuckD.ty": 0.7,
+  "R_mouth_funnelSuckU.ty": 0.7,
+  "R_mouth_pucker.ty": 0.3
+ },
+ "face": {},
+ "gnm_preset": 1
+}

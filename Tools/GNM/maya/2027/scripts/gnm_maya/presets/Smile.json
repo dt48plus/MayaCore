@@ -1,0 +1,12 @@
+{
+ "board": {
+  "L_eye_cheekRaise.ty": 0.5,
+  "L_eye_squint.ty": 0.2,
+  "L_mouth_corner.ty": 0.8,
+  "R_eye_cheekRaise.ty": 0.5,
+  "R_eye_squint.ty": 0.2,
+  "R_mouth_corner.ty": 0.8
+ },
+ "face": {},
+ "gnm_preset": 1
+}

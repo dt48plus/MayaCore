@@ -1,0 +1,13 @@
+{
+ "board": {
+  "C_jaw.ty": -0.6,
+  "L_brow_raiseIn.ty": 1.0,
+  "L_brow_raiseOut.ty": 1.0,
+  "L_eye_blink.ty": -0.7,
+  "R_brow_raiseIn.ty": 1.0,
+  "R_brow_raiseOut.ty": 1.0,
+  "R_eye_blink.ty": -0.7
+ },
+ "face": {},
+ "gnm_preset": 1
+}

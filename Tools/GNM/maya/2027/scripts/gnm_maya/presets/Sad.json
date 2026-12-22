@@ -1,0 +1,13 @@
+{
+ "board": {
+  "C_jaw_chinRaiseD.ty": 0.4,
+  "L_brow_raiseIn.ty": 0.9,
+  "L_mouth_corner.ty": -0.8,
+  "L_mouth_lowerLipDepress.ty": -0.2,
+  "R_brow_raiseIn.ty": 0.9,
+  "R_mouth_corner.ty": -0.8,
+  "R_mouth_lowerLipDepress.ty": -0.2
+ },
+ "face": {},
+ "gnm_preset": 1
+}

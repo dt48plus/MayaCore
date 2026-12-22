@@ -1,0 +1,14 @@
+{
+ "board": {
+  "L_brow_down.ty": -0.4,
+  "L_mouth_corner.ty": -0.3,
+  "L_mouth_upperLipRaise.ty": 0.7,
+  "L_nose_wrinkle.ty": 1.0,
+  "R_brow_down.ty": -0.4,
+  "R_mouth_corner.ty": -0.3,
+  "R_mouth_upperLipRaise.ty": 0.7,
+  "R_nose_wrinkle.ty": 1.0
+ },
+ "face": {},
+ "gnm_preset": 1
+}

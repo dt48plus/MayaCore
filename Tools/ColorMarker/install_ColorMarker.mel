@@ -1,0 +1,34 @@
+// Author: Ilhan Turan - https://ilhanturan.fr
+// Color Marker 4.0.0: drag this file into the Maya viewport, once the scripts and prefs folders are copied into
+// Documents\maya\2027. It adds the ColorMarker button to the dt48plus shelf (made if
+// missing), adds Color Marker's two start-up lines to your userSetup.mel without touching the rest of it, and saves
+// the shelves.
+global proc dt48plus_installColorMarker()
+{
+    global string $gShelfTopLevel;
+    python("import color_marker");
+    // userSetup.mel next to the color_marker folder: the lines are added once, the file is made if missing
+    python("import os, color_marker\n"
+        + "p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(color_marker.__file__))), 'userSetup.mel')\n"
+        + "line = 'catch(python(\"import color_marker.live; color_marker.live.sync_at_startup()\"));'\n"
+        + "old = open(p, encoding='utf-8').read() if os.path.isfile(p) else ''\n"
+        + "add = '// Color Marker (dt48plus): colour new objects by type from Maya start, when its setting is on\\n'\n"
+        + "add += 'if (!`about -batch`)\\n    ' + line + '\\n'\n"
+        + "sep = '' if not old or old.endswith('\\n') else '\\n'\n"
+        + "if line not in old: open(p, 'a', encoding='utf-8').write(sep + add)");
+    string $shelf = "dt48plus_sh";
+    if (!`layout -exists $shelf`)
+        addNewShelfTab $shelf;
+    string $buttons[] = `shelfLayout -query -childArray $shelf`;
+    for ($b in $buttons)
+        if (`shelfButton -exists $b` && `shelfButton -query -label $b` == "ColorMarker")
+            deleteUI $b;
+    shelfButton -parent $shelf -label "ColorMarker" -image "ColorMarker.png" -image1 "ColorMarker.png"
+        -style "iconOnly" -annotation "Color Marker: Outliner and viewport colours, by hand or by type"
+        -sourceType "python" -command "import color_marker\ncolor_marker.run()";
+    tabLayout -edit -selectTab $shelf $gShelfTopLevel;
+    saveAllShelves $gShelfTopLevel;
+    python("import color_marker.live; color_marker.live.sync()");
+    print "Color Marker 4.0.0 installed: the ColorMarker button is on the dt48plus shelf.\n";
+}
+dt48plus_installColorMarker();

@@ -1,0 +1,16 @@
+{
+ "board": {
+  "L_brow_down.ty": -1.0,
+  "L_eye_squint.ty": 0.5,
+  "L_mouth_press.ty": 0.6,
+  "L_mouth_tighten.ty": 0.4,
+  "L_nose_wrinkle.ty": 0.5,
+  "R_brow_down.ty": -1.0,
+  "R_eye_squint.ty": 0.5,
+  "R_mouth_press.ty": 0.6,
+  "R_mouth_tighten.ty": 0.4,
+  "R_nose_wrinkle.ty": 0.5
+ },
+ "face": {},
+ "gnm_preset": 1
+}
