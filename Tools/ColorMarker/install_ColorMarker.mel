@@ -19,6 +19,9 @@ global proc dt48plus_installColorMarker()
     string $shelf = "dt48plus_sh";
     if (!`layout -exists $shelf`)
         addNewShelfTab $shelf;
+    // Maya reads a shelf only when its tab is opened: open it first, or saving writes it back with this button alone
+    tabLayout -edit -selectTab $shelf $gShelfTopLevel;
+    shelfTabChange;
     string $buttons[] = `shelfLayout -query -childArray $shelf`;
     for ($b in $buttons)
         if (`shelfButton -exists $b` && `shelfButton -query -label $b` == "ColorMarker")
@@ -26,7 +29,6 @@ global proc dt48plus_installColorMarker()
     shelfButton -parent $shelf -label "ColorMarker" -image "ColorMarker.png" -image1 "ColorMarker.png"
         -style "iconOnly" -annotation "Color Marker: Outliner and viewport colours, by hand or by type"
         -sourceType "python" -command "import color_marker\ncolor_marker.run()";
-    tabLayout -edit -selectTab $shelf $gShelfTopLevel;
     saveAllShelves $gShelfTopLevel;
     python("import color_marker.live; color_marker.live.sync()");
     print "Color Marker 4.0.0 installed: the ColorMarker button is on the dt48plus shelf.\n";

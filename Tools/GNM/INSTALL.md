@@ -9,7 +9,8 @@ For Maya 2027 on Windows.
    asks to merge the folders.
 3. Open Maya and drag `install_GNM.mel` into the viewport. The GNM button appears on the **dt48plus** shelf
    (the shelf is made if you do not have it).
-4. Click **GNM**. The rig and the expression presets work right away.
+4. Click **GNM**. The rig and the expression presets work right away. The first time you make a head, Maya asks about
+   the plugin `gnm_cmd.py` (GNM's undo): tick **Apply to all plugins in this location**, then **Allow**.
 
 ## 2. The capture engine (once, for capture from video or photo)
 

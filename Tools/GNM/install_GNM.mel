@@ -7,6 +7,9 @@ global proc dt48plus_installGNM()
     string $shelf = "dt48plus_sh";
     if (!`layout -exists $shelf`)
         addNewShelfTab $shelf;
+    // Maya reads a shelf only when its tab is opened: open it first, or saving writes it back with this button alone
+    tabLayout -edit -selectTab $shelf $gShelfTopLevel;
+    shelfTabChange;
     string $buttons[] = `shelfLayout -query -childArray $shelf`;
     for ($b in $buttons)
         if (`shelfButton -exists $b` && `shelfButton -query -label $b` == "GNM")
@@ -14,7 +17,6 @@ global proc dt48plus_installGNM()
     shelfButton -parent $shelf -label "GNM" -imageOverlayLabel "GNM" -image "GNM.png" -image1 "GNM.png"
         -annotation "GNM: Google's head model as a Maya rig, and face capture from video or photo"
         -sourceType "python" -command "import gnm_maya\ngnm_maya.show()";
-    tabLayout -edit -selectTab $shelf $gShelfTopLevel;
     saveAllShelves $gShelfTopLevel;
     python("import gnm_maya");
     print "GNM 1.0.0 installed: the GNM button is on the dt48plus shelf.\n";
