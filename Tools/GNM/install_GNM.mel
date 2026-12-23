@@ -1,5 +1,5 @@
 // Author: Ilhan Turan - https://ilhanturan.fr
-// GNM 1.1.0: drag this file into the Maya viewport. It adds the GNM button to the dt48plus shelf (made if missing)
+// GNM 1.1.1: drag this file into the Maya viewport. It adds the GNM button to the dt48plus shelf (made if missing)
 // and saves the shelves. Copy the scripts and prefs folders of the zip into Documents\maya\2027 first.
 global proc dt48plus_installGNM()
 {
@@ -19,6 +19,6 @@ global proc dt48plus_installGNM()
         -sourceType "python" -command "import gnm_maya\ngnm_maya.show()";
     saveAllShelves $gShelfTopLevel;
     python("import gnm_maya");
-    print "GNM 1.1.0 installed: the GNM button is on the dt48plus shelf.\n";
+    print "GNM 1.1.1 installed: the GNM button is on the dt48plus shelf.\n";
 }
 dt48plus_installGNM();

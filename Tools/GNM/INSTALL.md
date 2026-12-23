@@ -1,10 +1,10 @@
-# GNM 1.1.0 — install
+# GNM 1.1.1 — install
 
 For Maya 2027 on Windows.
 
 ## 1. The tool
 
-1. Unzip `GNM-v1.1.0.zip`.
+1. Unzip `GNM-v1.1.1.zip`.
 2. Copy the `scripts` and `prefs` folders of `maya\2027` into your own `Documents\maya\2027`. Say yes if Windows
    asks to merge the folders.
 3. Open Maya and drag `install_GNM.mel` into the viewport. The GNM button appears on the **dt48plus** shelf

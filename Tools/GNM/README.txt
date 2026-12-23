@@ -1,4 +1,4 @@
-GNM 1.1.0 for Maya 2027 - by dt48plus (Ilhan Turan - https://ilhanturan.fr)
+GNM 1.1.1 for Maya 2027 - by dt48plus (Ilhan Turan - https://ilhanturan.fr)
 
 Google's GNM head and body models as a Maya rig: identity, expressions, OpenXR shapes and body controllers (FK/IK),
 with face capture from a video or a photo.

@@ -1,12 +1,12 @@
 # GNM for Maya
 
-**v1.1.0 · Maya 2027 · Windows · free** — by [dt48plus](https://ilhanturan.fr)
+**v1.1.1 · Maya 2027 · Windows · free** — by [dt48plus](https://ilhanturan.fr)
 
 [English](#english) · [Français](#français)
 
-![GNM window: Head, Face and Capture tabs](images/gnm_ui.png)
+![GNM window: Head, Body, Face and Capture tabs](images/gnm_ui.png)
 
-![GNM demo: head sliders, presets, face controls, capture](images/gnm_demo.gif)
+![GNM demo: head sliders, presets, face controls, capture, body](images/gnm_demo.gif)
 
 ![GNM head, the same head with its body, and the body posed](images/gnm_body.png)
 
@@ -44,12 +44,12 @@ This is an independent tool, not made or endorsed by Google.
   the head and keeps its face, expression, pose, keys and materials; **Delete body** goes back to the head. The skin of
   the body has its own UVs: a skin texture made for the head does not fit it.
 - **Capture:** fit the head and its expression to a video or a photo of a face, on the GPU or the CPU, and key the
-  result on the rig.
+  result on the rig. Head only: on a body, the arms, torso and legs are not captured.
 - **Key, Pose, Face** buttons to animate, with the 383 GNM targets and the 68 OpenXR targets on the head.
 
 ### Install
 
-1. Download `GNM-v1.1.0.zip` from the [release](../../../../releases/tag/GNM-v1.1.0) and unzip it.
+1. Download `GNM-v1.1.1.zip` from the [release](../../../../releases/tag/GNM-v1.1.1) and unzip it.
 2. Copy the `scripts` and `prefs` folders of `maya\2027` into your own `Documents\maya\2027`. Say yes if Windows
    asks to merge the folders.
 3. Open Maya and drag `install_GNM.mel` into the viewport. The GNM button appears on the **dt48plus** shelf.
@@ -108,12 +108,12 @@ articulations peuvent perdre du volume. Cet outil est indépendant : il n'est ni
   de la tête et garde son visage, son expression, sa pose, ses clés et ses matériaux ; **Delete body** revient à la
   tête. La peau du corps a ses propres UV : une texture de peau faite pour la tête ne lui va pas.
 - **Capture :** ajuste la tête et son expression sur une vidéo ou une photo d'un visage, sur le GPU ou le CPU, et
-  pose les clés sur le rig.
+  pose les clés sur le rig. Tête seulement : sur un corps, les bras, le torse et les jambes ne sont pas capturés.
 - Boutons **Key, Pose, Face** pour animer, avec les 383 cibles GNM et les 68 cibles OpenXR sur la tête.
 
 ### Installation
 
-1. Télécharge `GNM-v1.1.0.zip` depuis la [release](../../../../releases/tag/GNM-v1.1.0) et dézippe-le.
+1. Télécharge `GNM-v1.1.1.zip` depuis la [release](../../../../releases/tag/GNM-v1.1.1) et dézippe-le.
 2. Copie les dossiers `scripts` et `prefs` de `maya\2027` dans ton `Documents\maya\2027`. Réponds oui si Windows
    propose de fusionner les dossiers.
 3. Ouvre Maya et glisse `install_GNM.mel` dans le viewport. Le bouton GNM apparaît sur le shelf **dt48plus**.
