@@ -14,7 +14,28 @@
 
 ## English
 
-GNM for Maya brings Google's GNM (Generative aNthropometric Model, Apache 2.0), head and body, into Maya as a rig.
+GNM for Maya brings [Google's GNM](https://github.com/google/GNM), head and body, into Maya as a rig.
+
+### What is GNM?
+
+GNM (Generative aNthropometric Model, said "genome") is Google's open model of the human head and body. A few numbers
+describe a person: who they are (identity), their expression and their pose, and the model turns them into a 3D mesh.
+Google made GNM and gives it under Apache 2.0. This tool is the Maya side: it builds the rig, the controllers and the
+window, so you use GNM without writing code.
+
+| From Google | From this tool |
+|---|---|
+| The head and body models, the expressions, the 68 OpenXR shapes | The Maya rig, the face board, the controllers and FK/IK |
+| GNM Head Prediction, which reads a face in a video or a photo | The window, the presets, and the keys put on the rig |
+
+**Google's pages:** [code on GitHub](https://github.com/google/GNM) · [project site](https://google.github.io/GNM/) ·
+[GNM Body](https://google.github.io/GNM/body/) · [models](https://huggingface.co/google/gnm-v4) ·
+[paper](https://arxiv.org/abs/2607.23687)
+
+GNM Body is still a preview at Google: it has no pose correctives yet, so strong bends of the joints can lose volume.
+This is an independent tool, not made or endorsed by Google.
+
+### What it does
 
 - **Head:** make a head from identity sliders (sex, origin, 10 shape components and more), or average them.
 - **Face:** blend expressions (surprise, happy, wink, snarl and more), 10 presets included, and drive the 68 OpenXR
@@ -49,12 +70,35 @@ Documents\maya\2027\
 
 ### Licence
 
-Free under the [dt48plus Freeware Licence](LICENSE.md). GNM, its models and the capture engine are Google's, under
-Apache 2.0: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The tool is free under the [dt48plus Freeware Licence](LICENSE.md). [GNM](https://github.com/google/GNM), its models and the
+capture engine are Google's, under Apache 2.0: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). If you use GNM in
+research, Google asks you to cite its paper, *GNM Head: A Generative aNthropometric Model of the human head*
+([arXiv:2607.23687](https://arxiv.org/abs/2607.23687)).
 
 ## Français
 
-GNM for Maya amène dans Maya, sous forme de rig, GNM, le modèle génératif de Google (Apache 2.0), tête et corps.
+GNM for Maya amène [GNM, le modèle de Google](https://github.com/google/GNM), tête et corps, dans Maya sous forme de rig.
+
+### C'est quoi, GNM ?
+
+GNM (Generative aNthropometric Model, prononcé « genome ») est le modèle ouvert de Google pour la tête et le corps
+humains. Quelques nombres décrivent une personne : qui elle est (l'identité), son expression et sa pose, et le modèle
+en fait un maillage 3D. C'est Google qui a créé GNM et qui le donne sous licence Apache 2.0. Cet outil est la partie
+Maya : il construit le rig, les contrôleurs et la fenêtre, pour se servir de GNM sans écrire de code.
+
+| De Google | De cet outil |
+|---|---|
+| Les modèles de tête et de corps, les expressions, les 68 formes OpenXR | Le rig Maya, le tableau du visage, les contrôleurs et le FK/IK |
+| GNM Head Prediction, qui lit un visage dans une vidéo ou une photo | La fenêtre, les presets et les clés posées sur le rig |
+
+**Les pages de Google :** [code sur GitHub](https://github.com/google/GNM) · [site du projet](https://google.github.io/GNM/) ·
+[GNM Body](https://google.github.io/GNM/body/) · [modèles](https://huggingface.co/google/gnm-v4) ·
+[article](https://arxiv.org/abs/2607.23687)
+
+GNM Body est encore un aperçu chez Google : il n'a pas encore de correctifs de pose, donc les fortes pliures des
+articulations peuvent perdre du volume. Cet outil est indépendant : il n'est ni fait ni approuvé par Google.
+
+### Ce qu'il fait
 
 - **Head :** crée une tête avec les curseurs d'identité (sexe, origine, 10 composantes de forme et d'autres), ou
   fais-en la moyenne.
@@ -92,5 +136,7 @@ le bouton du shelf.
 
 ### Licence
 
-Gratuit, sous la [licence freeware dt48plus](LICENSE.md). GNM, ses modèles et le moteur de capture sont de Google,
-sous Apache 2.0 : voir [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+L'outil est gratuit, sous la [licence freeware dt48plus](LICENSE.md). [GNM](https://github.com/google/GNM), ses modèles et le
+moteur de capture sont de Google, sous Apache 2.0 : voir [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Pour un
+travail de recherche avec GNM, Google demande de citer son article, *GNM Head: A Generative aNthropometric Model of the
+human head* ([arXiv:2607.23687](https://arxiv.org/abs/2607.23687)).
