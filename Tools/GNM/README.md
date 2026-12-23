@@ -4,6 +4,8 @@
 
 [English](#english) · [Français](#français)
 
+![A GNM head and its body with their controllers, in the viewport of Maya](images/gnm_hero.png)
+
 ![GNM window: Head, Body, Face and Capture tabs](images/gnm_ui.png)
 
 ![GNM demo: head sliders, presets, face controls, capture, body](images/gnm_demo.gif)
