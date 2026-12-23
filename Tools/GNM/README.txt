@@ -1,7 +1,7 @@
-GNM 1.0.0 for Maya 2027 - by dt48plus (Ilhan Turan - https://ilhanturan.fr)
+GNM 1.1.0 for Maya 2027 - by dt48plus (Ilhan Turan - https://ilhanturan.fr)
 
-Google's GNM head model as a Maya rig: identity, expressions and OpenXR shapes, with face capture from a video or a
-photo.
+Google's GNM head and body models as a Maya rig: identity, expressions, OpenXR shapes and body controllers (FK/IK),
+with face capture from a video or a photo.
 
 Install
 1. Copy the scripts and prefs folders of maya\2027 into your Documents\maya\2027 (merge the folders).

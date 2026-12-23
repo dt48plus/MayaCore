@@ -1,5 +1,5 @@
 // Author: Ilhan Turan - https://ilhanturan.fr
-// GNM 1.0.0: drag this file into the Maya viewport. It adds the GNM button to the dt48plus shelf (made if missing)
+// GNM 1.1.0: drag this file into the Maya viewport. It adds the GNM button to the dt48plus shelf (made if missing)
 // and saves the shelves. Copy the scripts and prefs folders of the zip into Documents\maya\2027 first.
 global proc dt48plus_installGNM()
 {
@@ -15,10 +15,10 @@ global proc dt48plus_installGNM()
         if (`shelfButton -exists $b` && `shelfButton -query -label $b` == "GNM")
             deleteUI $b;
     shelfButton -parent $shelf -label "GNM" -imageOverlayLabel "GNM" -image "GNM.png" -image1 "GNM.png"
-        -annotation "GNM: Google's head model as a Maya rig, and face capture from video or photo"
+        -annotation "GNM: Google's head and body models as a Maya rig, and face capture from video or photo"
         -sourceType "python" -command "import gnm_maya\ngnm_maya.show()";
     saveAllShelves $gShelfTopLevel;
     python("import gnm_maya");
-    print "GNM 1.0.0 installed: the GNM button is on the dt48plus shelf.\n";
+    print "GNM 1.1.0 installed: the GNM button is on the dt48plus shelf.\n";
 }
 dt48plus_installGNM();

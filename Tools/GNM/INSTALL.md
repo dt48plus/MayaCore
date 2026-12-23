@@ -1,10 +1,10 @@
-# GNM 1.0.0 — install
+# GNM 1.1.0 — install
 
 For Maya 2027 on Windows.
 
 ## 1. The tool
 
-1. Unzip `GNM-v1.0.0.zip`.
+1. Unzip `GNM-v1.1.0.zip`.
 2. Copy the `scripts` and `prefs` folders of `maya\2027` into your own `Documents\maya\2027`. Say yes if Windows
    asks to merge the folders.
 3. Open Maya and drag `install_GNM.mel` into the viewport. The GNM button appears on the **dt48plus** shelf
@@ -26,7 +26,7 @@ It needs Internet and about 2.6 GB on disk, in `%USERPROFILE%\.gnm_maya`. Everyt
 | GNM Prediction | commit `201a9cf` of google/GNM | sha256 in `requirements.txt` |
 | JAX, TensorFlow, NumPy and the other 147 packages | exact versions of `requirements.txt` | sha256 of every file (`--require-hashes`) |
 
-Running it again rebuilds the environment from scratch. The GNM head models (Apache 2.0, Google) download on first
+Running it again rebuilds the environment from scratch. The GNM head and body models (Apache 2.0, Google) download on first
 use into `%USERPROFILE%\.cache\gnm`.
 
 ## Update and uninstall
